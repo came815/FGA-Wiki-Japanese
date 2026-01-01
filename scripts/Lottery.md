@@ -1,6 +1,6 @@
-> **WARNING:** Better avoid using the Lottery script on Boxes 1-10. If you don't have enough tickets, it can reset the box as soon as you receive the Grand Prize.
+> **警告:** ボックスガチャの1〜10箱目ではボックスガチャスクリプトの使用を避けた方がいいでしょう。十分なチケットがない場合、当たりを引くとすぐにボックスがリセットされる可能性があります。
 
-To make lottery script work, 2 images are needed per server
+ボックスガチャスクリプトを動作させるには、サーバーごとに2つの画像が必要です。
 
 1. `lottery.png`
    

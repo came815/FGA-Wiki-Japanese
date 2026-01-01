@@ -1,8 +1,8 @@
-We don't store your data. PERIOD.
-We don't even have a server to store them.
+私たちはあなたのデータを保存しません。以上。
+データを保存するサーバーさえ持っていません。
 
-What you do on your phone stays only on your phone or with the cloud backup providers you setup.
+あなたがスマートフォンで行うことは、あなたのスマートフォン内、またはあなたが設定したクラウドバックアッププロバイダーのみに留まります。
 
-The app doesn't have INTERNET permission either.
+このアプリにはインターネットアクセス権限もありません。
 
-For the crash reports on Google Play, we only get the Device model and the place in the code the error occurred and no other personal information that could be used to track you.
+Google Playでのクラッシュレポートについては、端末モデルとエラーが発生したコードの場所のみを取得しており、個人の追跡に使用できるその他の個人情報は取得していません。

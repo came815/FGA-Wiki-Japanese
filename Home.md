@@ -1,17 +1,17 @@
-Welcome to the Fate-Grand-Automata wiki!
+Fate-Grand-Automata Wikiへようこそ！
 
-WIKI IS UNDER CONSTRUCTION
+現在Wikiは作成中です
 
-#### Things we're absolutely against
+#### 絶対に反対していること
 
-This app is only meant to automate repetitive farming battles.\
-We don't plan on supporting things that could possibly lead to the creation of bot accounts which need no supervision from users OR things that will be blatant violation of FGO's ToS.
+このアプリは、反復的な周回バトルを自動化することのみを目的としています。\
+ユーザーの監視を必要としないボットアカウントの作成につながる可能性のある機能や、FGOの利用規約に明らかに違反するような機能はサポートしません。
 
-We won't provide support for:
+以下のような機能のサポートは行いません：
 
-1.  Re-rolling scripts
-2.  Automatically logging in at the reset times
-3.  Doing the story for you
-4.  Messing with the game data or network connections
-5.  Playing with screen turned OFF or FGO not in foreground
-6.  Playing offline (someone did DM me for this if you're wondering)
+1.  リセマラ用スクリプト
+2.  ログインボーナス取得のための自動ログイン
+3.  ストーリーの自動進行
+4.  ゲームデータやネットワーク接続の改ざん
+5.  画面オフ状態やバックグラウンドでのプレイ
+6.  オフラインプレイ（これについてDMが来たことがありますが、できません）

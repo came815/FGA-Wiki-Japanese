@@ -1,31 +1,31 @@
-First things first, before reporting any issues, try resetting these to defaults.
-The defaults should be good enough. Don't be too dumb when setting the values and complain to me that things don't work. Ideal values will vary between phones and potatoes.
+まず初めに、問題を報告する前に、これらの設定をデフォルトに戻してみてください。
+デフォルト値で十分なはずです。値を設定するときは慎重に行い、動作しないからといって文句を言わないでください。最適な値は、使用している端末やスペックによって異なります。
 
-### Wait after clicking (ms)
+### クリック後の待機時間 (ms)
 
-Delay after each click/tap unless clicking repeatedly. Some time is needed for the game's animations to finish.
+連続してクリックする場合を除き、各クリック/タップ後の遅延時間です。ゲームのアニメーションが完了するまである程度の時間が必要です。
 
-### Click duration (ms)
+### クリック時間 (ms)
 
-Every tap/click is like a hold and release performed quickly. This sets the time difference between the two.
+すべてのタップ/クリックは、素早い長押しとリリースのようなものです。これはその2つの間の時間差を設定します。
 
-### Multi-click delay (ms)
+### 連続クリックの遅延 (ms)
 
-Delay between individual taps/clicks when doing so repeatedly like at the end of battles, friend point summon and lottery script.
+戦闘終了時、フレンドポイント召喚、ボックスガチャスクリプトなど、繰り返しタップ/クリックを行う際の個々のタップ/クリック間の遅延時間です。
 
-### Wait after swiping (ms)
+### スワイプ後の待機時間 (ms)
 
-Wait after all swipes.
-Right now, it is only used when searching for friend supports and in Gift Box script, but will also be used for cases where any other swipes get added in future. Some time is needed for the game's animations to finish.
+すべてのスワイプ後の待機時間です。
+現在は、サポート探索時とプレゼントボックススクリプトでのみ使用されていますが、将来的に他のスワイプが追加された場合にも使用されます。ゲームのアニメーションが完了するまである程度の時間が必要です。
 
-### Swipe duration (ms)
+### スワイプ時間 (ms)
 
-Time taken to swipe. Swiping faster will scroll more, slower will scroll less.
+スワイプにかかる時間です。スワイプを速くするとスクロール量が増え、遅くするとスクロール量が減ります。
 
-### Support Swipe Multiplier (%)
+### サポートスクロール倍率 (%)
 
-Control the length of swipes in support screen. This multiples with the number of pixels to swipe over. Use along with swipe duration to tweak it to your needs.
+サポート画面でのスワイプの長さを制御します。これはスワイプするピクセル数に乗算されます。スワイプ時間と一緒に使用して、必要に応じて調整してください。
 
-### Wait Multiplier (%)
+### 待機時間倍率 (%)
 
-This multiples to every wait/delay. So, you can make the overall script slower/faster by using this.
+これはすべての待機/遅延時間に乗算されます。したがって、これを使用してスクリプト全体の速度を遅くしたり速くしたりできます。

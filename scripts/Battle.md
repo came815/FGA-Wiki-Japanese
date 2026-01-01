@@ -1,320 +1,314 @@
 
-- [Introduction](#introduction)
-- [Video Introduction](#video-introduction)
-- [Battle Configs](#battle-configs)
-  - [Step 1 - Enter the Battle Configs menu](#step-1---enter-the-battle-configs-menu)
-  - [Step 2 - Create new script with the floating action button.](#step-2---create-new-script-with-the-floating-action-button)
-  - [Step 3 - Give your script a name](#step-3---give-your-script-a-name)
-  - [Step 4 - Edit the command](#step-4---edit-the-command)
-- [Commands](#commands)
-  - [Party Mapping](#party-mapping)
-  - [Skills mapping](#skills-mapping)
-  - [Targeting](#targeting)
-  - [Special Skills](#special-skills)
-    - [Kukulkan/UDK-Barghest](#kukulkanudk-barghest)
-      - [Kukulkan](#kukulkan)
-      - [UDK-Barghest](#udk-barghest)
-    - [Emiya](#emiyabb-dubai)
-    - [Space Ishtar](#space-ishtar)
-    - [Mélusine/Ptolemaios](#mélusineptolemaios)
-      - [Warning about Mélusine option.](#warning-about-the-mélusine-option)
-    - [Soujuurou/Charlotte](#soujuuroucharlottehakunovan-gogh-miner)
-  - [Enemy Targeting](#enemy-targeting)
-  - [Noble Phantasm (NP) Order](#noble-phantasm-np-order)
-    - [Cards before NP](#cards-before-np)
-  - [Master skills](#master-skills)
-  - [Master skills - Plugsuit](#master-skills---plugsuit)
-  - [Next turn in the same wave, and Next wave](#next-turn-in-the-same-wave-and-next-wave)
-    - [Next Wave](#next-wave)
-    - [Next Turn in the same wave](#next-turn-in-the-same-wave)
-    - [Wave and Turn Indicator](#wave-and-turn-indicator)
-    - [Raid Battle](#raid-battle)
-- [Additional Battle Config (optional)](#additional-battle-config-optional)
-  - [Materials](#materials)
-  - [Spam](#spam)
-  - [Server](#server)
-  - [Party Selection](#party-selection)
-  - [Card Priority (optional)](#card-priority-optional)
-    - [Card Priority explanation](#card-priority-explanation)
-      - [Symbols used in Card Priority](#symbols-used-in-card-priority)
-    - [Servant Priority](#servant-priority)
-    - [Rearrange Cards](#rearrange-cards)
-    - [Brave Chain](#brave-chain)
-  - [Support Selection](#support-selection)
-    - [Class Selection](#class-selection)
-    - [Support Selection Options](#support-selection-options)
-    - [Preferred Selection](#preferred-selection)
-      - [Preferred Selection - Preferred Servant](#preferred-selection---preferred-servant)
-      - [Preferred Servant - Preferred CE](#preferred-servant---preferred-ce)
-      - [Preferred Servant - Preferred Friends](#preferred-servant---preferred-friends)
-      - [Final Look](#final-look)
-      - [Fallback](#fallback)
+- [はじめに](#はじめに)
+- [動画紹介](#動画紹介)
+- [バトル設定](#バトル設定)
+  - [ステップ 1 - バトル設定メニューに入る](#ステップ-1---バトル設定メニューに入る)
+  - [ステップ 2 - フローティングアクションボタンで新しいスクリプトを作成する](#ステップ-2---フローティングアクションボタンで新しいスクリプトを作成する)
+  - [ステップ 3 - スクリプトに名前を付ける](#ステップ-3---スクリプトに名前を付ける)
+  - [ステップ 4 - コマンドを編集する](#ステップ-4---コマンドを編集する)
+- [コマンド](#コマンド)
+  - [パーティ配置](#パーティ配置)
+  - [スキル配置](#スキル配置)
+  - [ターゲット](#ターゲット)
+  - [特殊スキル](#特殊スキル)
+    - [ククルカン/UDK-バーゲスト](#ククルカンudk-バーゲスト)
+      - [ククルカン](#ククルカン)
+      - [UDK-バーゲスト](#udk-バーゲスト)
+    - [エミヤ/BBドバイ](#エミヤbbドバイ)
+    - [スペース・イシュタル](#スペース・イシュタル)
+    - [メリュジーヌ/プトレマイオス](#メリュジーヌプトレマイオス)
+      - [メリュジーヌのオプションに関する警告](#メリュジーヌのオプションに関する警告)
+    - [静希草十郎/シャルロット](#静希草十郎シャルロットハクノゴッホマイナー)
+  - [エネミーターゲット](#エネミーターゲット)
+  - [宝具 (NP) 順序](#宝具-np-順序)
+    - [宝具前の通常カード](#宝具前の通常カード)
+  - [マスタースキル](#マスタースキル)
+  - [マスタースキル - オーダーチェンジ](#マスタースキル---オーダーチェンジ)
+  - [同WAVE内の次ターン、および次WAVE](#同wave内の次ターンおよび次wave)
+    - [次WAVE](#次wave)
+    - [同WAVE内の次ターン](#同wave内の次ターン)
+    - [WAVEとターンインジケーター](#waveとターンインジケーター)
+    - [レイドバトル](#レイドバトル)
+- [追加バトル設定 (オプション)](#追加バトル設定-オプション)
+  - [素材](#素材)
+  - [スパム](#スパム)
+  - [サーバー](#サーバー)
+  - [パーティ選択](#パーティ選択)
+  - [カード優先度 (オプション)](#カード優先度-オプション)
+    - [カード優先度の説明](#カード優先度の説明)
+      - [カード優先度で使用される記号](#カード優先度で使用される記号)
+    - [サーヴァント優先度](#サーヴァント優先度)
+    - [カードの並べ替え](#カードの並べ替え)
+    - [ブレイブチェイン](#ブレイブチェイン)
+  - [サポート選択](#サポート選択)
+    - [クラス選択](#クラス選択)
+    - [サポート選択オプション](#サポート選択オプション)
+    - [優先選択](#優先選択)
+      - [優先選択 - 優先サーヴァント](#優先選択---優先サーヴァント)
+      - [優先サーヴァント - 優先礼装](#優先サーヴァント---優先礼装)
+      - [優先サーヴァント - 優先フレンド](#優先サーヴァント---優先フレンド)
+      - [最終確認](#最終確認)
+      - [フォールバック](#フォールバック)
 
-# Introduction
+# はじめに
 
-First and foremost, if you are new to FGA - you have come to the right place.
+まず初めに、FGAを初めて使う方は、正しい場所に来ました。
 
-This battle section is strictly for FGA Battle Configuration.
+このバトルセクションは、FGAバトル設定専用です。
 
-# Video Introduction
+# 動画紹介
 
-Please be warned it is a bit outdated, but it should give you a general idea of how to setup FGA for yourself.
+少し古い内容ですが、FGAの設定方法の概要を知ることができます。
 
-<a href="https://youtube.com/watch?v=JOwupZ4W8AQ&feature=youtu.be" target="_blank"> FGA Tutorial - Build 1437 </a>  
+<a href="https://youtube.com/watch?v=JOwupZ4W8AQ&feature=youtu.be" target="_blank"> FGA チュートリアル - Build 1437 </a>  
 
-# Battle Configs
+# バトル設定
 
-Assuming you have watched the video introduction, this section will go more in-depth tutorial on setting up a battle config.
+動画紹介を見た前提で、このセクションではバトル設定のセットアップについてより詳しく解説します。
 
-This in-depth tutorial will cover on creating scripts that will use 'Skills', 'NP', 'Command Cards' and 'Pick Supports'.
+この詳細チュートリアルでは、「スキル」、「宝具」、「コマンドカード」、「サポート選択」を使用するスクリプトの作成について説明します。
 
-## Step 1 - Enter the Battle Configs menu
+## ステップ 1 - バトル設定メニューに入る
 
-Find the below icon and label and select it.
+以下のアイコンとラベルを見つけて選択してください。
 
 ![Battle Configs image](https://i.imgur.com/gHvukdq.jpeg "Battle Configs")
 
-## Step 2 - Create new script with the floating action button.
+## ステップ 2 - フローティングアクションボタンで新しいスクリプトを作成する
 
-Create new script by tapping this icon
+このアイコンをタップして新しいスクリプトを作成します
 
 ![Battle Configs - Create New Script](https://i.imgur.com/9zUDLWf.jpeg "Battle Configs - Create New Script")
 
-## Step 3 - Give your script a name
+## ステップ 3 - スクリプトに名前を付ける
 
 ![Battle Configs - Name Script](https://i.imgur.com/O108gg6.jpeg "Battle Configs - Name Script")
 
-You can also add a special note (optional) to your script.
+スクリプトに特別なメモ（オプション）を追加することもできます。
 
-The note can be anything like which servants are apart the team you use this script on and so on
+メモには、このスクリプトを使用するチームのサーヴァントなど、何でも記述できます。
 
-## Step 4 - Edit the command
+## ステップ 4 - コマンドを編集する
 
-This is where you'll create your commands that FGA will use in battle.
+ここで、FGAが戦闘で使用するコマンドを作成します。
 
 ![Battle Configs - Command](https://i.imgur.com/2pzGUNp.jpeg "Command")
 
-# Commands
+# コマンド
 
-## Party Mapping
+## パーティ配置
 
-When creating a battle script, you have to remember that servant positions are important.
+バトルスクリプトを作成する際、サーヴァントの位置が重要であることを覚えておいてください。
 
-Each servant in your party will be given a number from 1 to 6, first to last.  
+パーティ内の各サーヴァントには、最初から最後まで1〜6の番号が割り当てられます。  
 ![Battle Configs - Servant Position in FGO ](https://i.imgur.com/w14U3rm.jpeg "Servant Position in FGO ")  
 ![Battle Configs - Servant Position Reference in FGA](https://i.imgur.com/v0Bllrk.jpeg "Servant Position Reference in FGA")
 
-## Skills mapping
+## スキル配置
 
-When creating scripts 'Skills' and 'NP', you create by basing on your servant positions with each skill is represented by a letter on the command  
-creator.
+スクリプトの「スキル」と「宝具」を作成するときは、サーヴァントの位置に基づいて作成し、各スキルはコマンド作成ツール上の文字で表されます。
 
 ![Battle Configs - FGO to FGA Command mapping | Servant skills](https://i.imgur.com/qsYHZBi.jpeg "FGO to FGA Command mapping | Servant skills")  
 ![Battle Configs - FGO to FGA Command mapping | Servant skills](https://i.imgur.com/O3WlnEK.jpeg "FGA Command | Servant skills")
 
-## Targeting
+## ターゲット
 
-Skills that are targetable will use the servants position number to apply the skill to them
+ターゲット可能なスキルは、サーヴァントの位置番号を使用してスキルを適用します。
 
 ![Battle Configs - FGA Command | Servant skills - targetable](https://i.imgur.com/CSwxJbX.jpeg "FGA Command | Servant skills - targetable")  
 ![Battle Configs - FGO to FGA Command mapping | Servant skills - targetable](https://i.imgur.com/48SRqqX.jpeg "FGO to FGA Command mapping | Servant skills - targetable")
 
-## Special Skills
+## 特殊スキル
 
-Due to the nature of some skills, they will have a different/additional command mapping to accommodate them.
+一部のスキルの性質上、それらに対応するために異なる/追加のコマンドマッピングが必要になります。
 
-After clicking on a skill in the command builder, FGA will show buttons at the bottom to deal with the special skills.
+コマンドビルダーでスキルをクリックした後、FGAは下部に特殊スキルを処理するためのボタンを表示します。
 ![Special Skill Buttons](https://github.com/user-attachments/assets/2a0c7d82-44a7-4add-9c7d-60cb49b56977)
 
-### Kukulkan/UDK-Barghest
-#### Kukulkan
-Kukulkan's [First Skill](https://fategrandorder.fandom.com/wiki/Kukulkan#First_Skill) and [Third Skill](https://fategrandorder.fandom.com/wiki/Kukulkan#Third_Skill) are self-targeting skills which can gain optional effects by paying crit stars.
+### ククルカン/UDK-バーゲスト
+#### ククルカン
+ククルカンの[第1スキル](https://fategrandorder.fandom.com/wiki/Kukulkan#First_Skill)と[第3スキル](https://fategrandorder.fandom.com/wiki/Kukulkan#Third_Skill)は、スターを消費することで追加効果を得られる自己ターゲットスキルです。
 
-Use `Option 1` if you don't want to use critical stars.
+クリティカルスターを使用したくない場合は `Option 1` を使用します。
 
 ![Kukulkan use option 1](https://github.com/user-attachments/assets/5b25221d-98d9-49a4-ade6-9c59ed6ae4f5)
 
-Use `Option 2` if you want to use critical stars.
+クリティカルスターを使用したい場合は `Option 2` を使用します。
 
 ![Kukulkan use option 2](https://github.com/user-attachments/assets/51091fab-ac7f-4bd3-86d4-2c27087d4405)
 
-You can click on the Kukulkan button below to replace the button labels with more helpful ones.
+下のククルカンボタンをクリックすると、ボタンのラベルをより分かりやすいものに置き換えることができます。
 
-Note: You don't have to always click it when using certain servants, this is only for visual purposes.
+注：特定のサーヴァントを使用する際に必ずクリックする必要はありません。これは視覚的な目的のためだけです。
 
 ![Updating Button labels for choices 2 option](https://github.com/user-attachments/assets/53f7d44b-9af8-4a49-a9ea-525e00eff1da)
 
-**Battle**  
+**バトル**  
 ![Kuku s1/s3](https://i.imgur.com/JwD0rAe.gif)
   
 ---  
-The [Second Skill](https://fategrandorder.fandom.com/wiki/Kukulkan#Second_Skill) is a targetable skill which can also gain an additional effect by paying crit stars.
+[第2スキル](https://fategrandorder.fandom.com/wiki/Kukulkan#Second_Skill)はターゲット可能なスキルで、これもスターを消費することで追加効果を得られます。
 
-Use `Option 1` if you don't want to use critical stars or `Option 2` if you want to. Afterwards, choose a Servant to target.
+クリティカルスターを使用したくない場合は `Option 1`、使用したい場合は `Option 2` を使用します。その後、ターゲットにするサーヴァントを選択します。
 
-**Battle**  
+**バトル**  
 ![kuku s2](https://i.imgur.com/b7Pdy4E.gif)
 
-#### UDK-Barghest
-UDK-Barghest's [Third Skill](https://fategrandorder.fandom.com/wiki/UDK-Barghest#Third_Skill) can optionally turn her NP from an AoE to a Single Target Noble Phantasm.
+#### UDK-バーゲスト
+UDK-バーゲストの[第3スキル](https://fategrandorder.fandom.com/wiki/UDK-Barghest#Third_Skill)は、オプションで宝具を全体攻撃から単体攻撃に変更できます。
 
-To choose between AoE and Single Target, first click `Choices (2)` and then click `Option 1` for AoE or `Option 2` for Single Target.
+全体攻撃と単体攻撃を選択するには、まず `Choices (2)` をクリックし、全体攻撃の場合は `Option 1`、単体攻撃の場合は `Option 2` をクリックします。
 
-You can click the `UDK-Barghest` button at the bottom to change the button descriptions to more fitting ones.
+下部の `UDK-Barghest` ボタンをクリックすると、ボタンの説明をより適切なものに変更できます。
 ![Barghest s3](https://github.com/user-attachments/assets/d8cfd999-d6b8-493e-b967-ec9751db1477)
 
-### Emiya/BB Dubai
-Emiya and BB Dubai can change their NP to 1 of 2 variants with their skills. After clicking on a 3rd skill in the command builder, `NP Type (2)` will appear at the bottom and needs to be picked for those Servants.
+### エミヤ/BBドバイ
+エミヤとBBドバイは、スキルによって宝具を2種類のバリエーションのいずれかに変更できます。コマンドビルダーで第3スキルをクリックすると、下部に `NP Type (2)` が表示されるので、これらのサーヴァントにはそれを選択する必要があります。
 
-Only use the `"NP Type(2)"` option if you're using an Emiya with a fully upgraded third skill.  
+エミヤの第3スキルが完全に強化されている場合のみ、`"NP Type(2)"` オプションを使用してください。
 ![Emiya's Third Skill Max Upgrade](https://i.imgur.com/ZKH1qSV.png)  
 ![Emiya's Support Third Skill Max Upgrade](https://i.imgur.com/sFI8IQx.png)  
-Note: FGA doesn't have the capability to detect if the skill is fully upgraded or not, but you can use preferred friends to ensure that you get  the right support.
+注：FGAにはスキルが完全に強化されているかどうかを検出する機能はありませんが、優先フレンドを使用して適切なサポートを確保できます。
 
-After clicking, `NP Type (2)`, you'll see 2 Options. Click on the buttons at the bottom to see the effects of each Option for Emiya and BB Dubai.
+`NP Type (2)` をクリックすると、2つのオプションが表示されます。下部のボタンをクリックすると、エミヤとBBドバイの各オプションの効果を確認できます。
 
-Note: You don't have to always click it when using certain servants, this is only for visual purposes.
+注：特定のサーヴァントを使用する際に必ずクリックする必要はありません。これは視覚的な目的のためだけです。
 
 ![Emiya and BB Dubai Options](https://github.com/user-attachments/assets/3c608461-9809-4c8d-851c-9c8bdcb5e0f1)
 
-**Battle**  
+**バトル**  
 ![Emiya](https://i.imgur.com/sYxXXO2.gif)
-### Space Ishtar
+### スペース・イシュタル
 
-Space Ishtar's [Second Skill](https://fategrandorder.fandom.com/wiki/Space_Ishtar#Second_Skill) can also change her NP type, but she has 3 options to choose from: Quick, Arts and Buster
+スペース・イシュタルの[第2スキル](https://fategrandorder.fandom.com/wiki/Space_Ishtar#Second_Skill)も宝具タイプを変更できますが、彼女にはクイック、アーツ、バスターの3つの選択肢があります。
 
-After clicking on a 2nd Servant Skill, `NP Type (3)` will appear at the bottom, which will lead you to a new screen where you can select one of 3 options. You can check what would the skill at that option do by pressing the buttons below.
+第2サーヴァントスキルをクリックすると、下部に `NP Type (3)` が表示され、3つのオプションのいずれかを選択できる新しい画面に移動します。下のボタンを押すと、そのオプションのスキルが何をするかを確認できます。
 
-Note: You don't have to always click it when using certain servants, this is only for visual purposes.
+注：特定のサーヴァントを使用する際に必ずクリックする必要はありません。これは視覚的な目的のためだけです。
 
 ![Updating Button labels for three targets option](https://github.com/user-attachments/assets/43997d9f-154b-4c7c-89e7-a2d405c154df)
 
-**Battle**  
+**バトル**  
 ![Ishtar](https://i.imgur.com/CuBYrDT.gif)
 
-### Mélusine/Ptolemaios
-Mélusine's [Third Skill at Ascension 1 and 2](https://fategrandorder.fandom.com/wiki/M%C3%A9lusine#Third_Skill) and Ptolemaios's [Third Skill](https://fategrandorder.fandom.com/wiki/Ptolemaios#Third_Skill) change the Servant's Ascension  
-forms in the middle of the battle.
+### メリュジーヌ/プトレマイオス
+メリュジーヌの[再臨段階1および2での第3スキル](https://fategrandorder.fandom.com/wiki/M%C3%A9lusine#Third_Skill)と、プトレマイオスの[第3スキル](https://fategrandorder.fandom.com/wiki/Ptolemaios#Third_Skill)は、戦闘中にサーヴァントの再臨段階を変更します。
 
-Use the `Transform` option to both account for the long animation and for the changed face cards. Otherwise, Servant Priority will be broken for the rest of the battle.
+長いアニメーションと変更されたフェイスカードの両方を考慮するために、`Transform` オプションを使用してください。そうしないと、戦闘の残りの部分でサーヴァント優先度が機能しなくなります。
 ![Mélusine/Ptolemaios Option](https://github.com/user-attachments/assets/2b224ce2-48a6-4a21-9753-c328b207c7a2)
 
-Battle
+バトル
 
 ![Mélusine option](https://i.imgur.com/hX2mGjA.gif)
 
-#### Warning about the Mélusine option.
-After using Mélusine's third skill at ascension 1 and 2, any succeeding use of third skill  
-should use the normal third skill. So if Mélusine is in the 1st position, use `c`.
+#### メリュジーヌのオプションに関する警告
+メリュジーヌの再臨段階1および2での第3スキルを使用した後は、それ以降の第3スキルの使用には通常の第3スキルを使用する必要があります。つまり、メリュジーヌが1番目の位置にいる場合は、`c` を使用します。
 
-If you're already starting the battle with Mélusine in Ascension 3, there's no need to use  
-the `Transform` option since she won't change forms.
+メリュジーヌがすでに再臨段階3で戦闘を開始している場合は、形態変化しないため、`Transform` オプションを使用する必要はありません。
 
-With Ptolemaios you will need to keep using the `Transform` option as he changes forms on every  
-use of his third skill.
+プトレマイオスの場合、第3スキルを使用するたびに形態が変化するため、`Transform` オプションを使用し続ける必要があります。
 
-### Soujuurou/Charlotte/Hakuno/Van Gogh Miner
-Some Servants have special skills with 3 choices, which requires clicking the `Choices (3)` button in FGA.
+### 静希草十郎/シャルロット/ハクノ/ゴッホマイナー
+一部のサーヴァントは3つの選択肢を持つ特殊スキルを持っており、FGAで `Choices (3)` ボタンをクリックする必要があります。
 
-- Soujuurou's [3rd skill](https://fategrandorder.fandom.com/wiki/Shizuki_S%C5%8Dj%C5%ABr%C5%8D#Third_Skill) can change the command cards after one turn
-- Charlotte's [Upgraded 3rd skill](https://fategrandorder.fandom.com/wiki/Charlotte_Corday#Third_Skill) can have different effects depending on the choice you choose.
-- Hakuno's [3rd skill](https://fategrandorder.fandom.com/wiki/Kishinami_Hakuno_(Female)#Third_Skill) can increase damage for 3 turns.
-- Van Gogh Miner's [1st skill](https://fategrandorder.fandom.com/wiki/Van_Gogh_(Miner)#First_Skill) can increase card effectiveness for 3 turns.
+- 静希草十郎の[第3スキル](https://fategrandorder.fandom.com/wiki/Shizuki_S%C5%8Dj%C5%ABr%C5%8D#Third_Skill)は、1ターン後にコマンドカードを変更できます
+- シャルロットの[強化済み第3スキル](https://fategrandorder.fandom.com/wiki/Charlotte_Corday#Third_Skill)は、選択した選択肢によって異なる効果を得られます。
+- ハクノの[第3スキル](https://fategrandorder.fandom.com/wiki/Kishinami_Hakuno_(Female)#Third_Skill)は、3ターンの間ダメージを増加させることができます。
+- ゴッホマイナーの[第1スキル](https://fategrandorder.fandom.com/wiki/Van_Gogh_(Miner)#First_Skill)は、3ターンの間カード性能を増加させることができます。
 
 ![Choice Three Option](https://github.com/user-attachments/assets/3eedd53f-d7ab-40ea-9e08-bc7dd1d55033)
 
-You can check what would the skill at that option do by pressing the buttons below.
+下のボタンを押すと、そのオプションのスキルが何をするかを確認できます。
 
-Note: You don't have to always click it when using certain servants, this is only for visual purposes.
+注：特定のサーヴァントを使用する際に必ずクリックする必要はありません。これは視覚的な目的のためだけです。
 ![Updating Button labels for choice three option slot 1](https://github.com/user-attachments/assets/3514c367-2170-4063-9f15-7fe923b479a4)
 
 ![Updating Button labels for choice three option slot 3](https://github.com/user-attachments/assets/efff0a9c-ad4c-40e8-af36-40139a8269ca)
 
-**Battle**  
+**バトル**  
 ![Soujuurou](https://i.imgur.com/Dg3k6jM.gif)
-## Enemy Targeting
+## エネミーターゲット
 
-Like your servants, enemies also have a number and can be targeted too.
+味方のサーヴァントと同様に、敵にも番号があり、ターゲットにすることができます。
 
 ![Battle Configs - FGO to FGA Command mapping | Enemy Targeting](https://i.imgur.com/bWmlZxc.jpeg "FGO to FGA Command mapping | Enemy Targeting")![Battle Configs - FGA Command | Enemy Targeting](https://i.imgur.com/obg3W9d.jpeg "FGA Command | Enemy Targeting")
 
-Like in FGO, you can only select one enemy at a time.
+FGOと同様に、一度に選択できる敵は1体のみです。
 
 ![Battle Configs - FGA Command | Enemy Targeting](https://i.imgur.com/174JOiI.gif "FGA Command | Enemy Targeting")
 
-## Noble Phantasm (NP) Order
+## 宝具 (NP) 順序
 
-Noble Phantasm (NP) use your servants position.
+宝具 (NP) はサーヴァントの位置を使用します。
 
-**Note:** NP can be used in any order.  
-Keep in mind, they will be __*used in the order you choose*__ them.
+**注:** NPは任意の順序で使用できます。  
+ただし、__*選択した順序で使用される*__ことに注意してください。
 
 ![Battle Configs - FGO to FGA Command mapping | Noble Phantasm](https://i.imgur.com/QqAdwQO.jpeg "FGO to FGA Command mapping | Noble Phantasm")  
 ![Battle Configs - FGA Command | Noble Phantasm](https://i.imgur.com/wGC1mDx.jpeg "FGA Command | Noble Phantasm")
 
-### Cards before NP
+### 宝具前の通常カード
 
-If you ever need to use cards before NP, you can select the following options.
+NPの前にカードを使用する必要がある場合は、以下のオプションを選択できます。
 
 ![Cards before NP](https://i.imgur.com/XTrJTZT.png)
 
-## Master skills
+## マスタースキル
 
-Master skills is handled the same way for all 'Mystic Codes' with an exception to the Plugsuit.
+マスタースキルは、オーダーチェンジを除き、すべての「魔術礼装」で同様に処理されます。
 
 ![Battle Configs - FGO to FGA Command mapping | Mystic Codes](https://i.imgur.com/2FTn2rj.jpeg "FGO to FGA Command mapping | Mystic Codes")
 
 ![Battle Configs - FGA Command | Mystic Code](https://i.imgur.com/c97pPEU.jpeg "FGA Command | Mystic Code")
 
-## Master skills - Plugsuit
+## マスタースキル - オーダーチェンジ
 
-The `l` command should not be used when using the Plugsuit mystic code. Instead, the Plugsuit order change command should be used with
+オーダーチェンジ魔術礼装を使用する場合は、`l` コマンドを使用しないでください。代わりに、オーダーチェンジコマンドを使用してください。
 
 ![Battle Configs - FGA Command | Mystic Code - Plugsuit](https://i.imgur.com/LQVSDkA.png "FGA Command | Mystic Code - Plugsuit")
 
-This will trigger the Plugsuit order change menu.
+これにより、オーダーチェンジメニューが起動します。
 
 ![Order Change](https://i.imgur.com/BY5izMc.png)
 
-## Next turn in the same wave, and Next wave
+## 同WAVE内の次ターン、および次WAVE
 
-This step will cover both wave and turn options.
+このステップでは、WAVEとターンの両方のオプションについて説明します。
 
 ![Battle Configs - FGA Command | Wave and Turn options](https://i.imgur.com/L1PhUKr.jpeg "FGA Command | Wave and Turn options")
 
-### Next Wave
+### 次WAVE
 
-A wave or battle that's displayed in the top right corner
+右上に表示されるWAVEまたはバトルです。
 
 ![Battle Configs - FGA Command | Wave](https://i.imgur.com/2AKqyb4.jpeg)
 
-After settings your skills or NPs for a wave you can switch to the next wave by pressing this "Next Wave" button.
+WAVEのスキルやNPを設定した後、この「次WAVE」ボタンを押すことで次のWAVEに切り替えることができます。
 
 ![Battle Configs - FGA Command | Next Wave Symbol](https://i.imgur.com/1oxfjxB.jpeg "Next Wave Symbol")
 
-Take note of the symbol above. This will indicate that you've skipped to the next wave.
+上記の記号に注意してください。これは、次のWAVEにスキップしたことを示します。
 
-By wave skipping, you're telling FGA that you don't want do anything else until you're on the next wave.
+WAVEをスキップすることで、次のWAVEになるまで他に何もしないことをFGAに指示します。
 
-**Be warned** that if you use the next wave button then any skill you use after that will only activate during the next wave so make sure you  
-double-check your script to see if you have made any mistakes.
+次のWAVEボタンを使用すると、それ以降に使用するすべてのスキルは次のWAVEでのみアクティブになるため、**注意**してください。  
+スクリプトを再確認して間違いがないか確認してください。
 
 ___  
 
-### Next Turn in the same wave
+### 同WAVE内の次ターン
 
 ![Battle Configs - FGA Command | Next Turn Symbol](https://i.imgur.com/oLEXWYG.jpeg "Next Turn Symbol")
 
-Turns are indicated by this symbol
+ターンはこの記号で示されます
 
 ![Battle Configs - FGA Command | Next Turn Symbol](https://i.imgur.com/YuEz0sl.jpeg "Next Turn Symbol")
   
 ---  
 
-### Wave and Turn Indicator
+### WAVEとターンインジケーター
 
-With the recent update as of FGA [Build 2382](https://github.com/Fate-Grand-Automata/FGA/releases/tag/2382). You're now able to track the current  
-wave and turn in your command.
+FGA [Build 2382](https://github.com/Fate-Grand-Automata/FGA/releases/tag/2382)以降、現在のWAVEとターンをコマンドで追跡できるようになりました。
 
 ![Main menu](https://i.imgur.com/yvcme5d.png)
 
@@ -322,251 +316,250 @@ wave and turn in your command.
   
 ---  
 
-### Raid Battle
+### レイドバトル
 
-Raid Battles can sometimes only have 1 wave.
+レイドバトルは1WAVEしかない場合があります。
 
 ![Raid](https://i.imgur.com/cCjdCIM.jpeg)
 
-In those cases, you must select the `Next turn in the same wave` option.
+その場合は、`同WAVE内の次ターン`のオプションを選択する必要があります。
 
 ![Raid Option](https://i.imgur.com/oBUJcqJ.png)
 
 ___  
 
-# Additional Battle Config (optional)
+# 追加バトル設定 (オプション)
 
-## Materials
+## 素材
 
-Materials can be used when you want to farm a specific material.
+特定の素材を周回したい場合に使用できます。
 
 ![Battle Configs - Material](https://i.imgur.com/ctteami.jpeg "Battle Configs - Material")
 
 ![Material Selection](https://i.imgur.com/2IQKvSj.png)
 
-Any Selected Material will be shown at the top of the list.
+選択した素材はリストの一番上に表示されます。
 
 ![Selected Material](https://i.imgur.com/FGyjJng.png)
 
-After selecting the material and pressing `OK`, you'll see a summary of the first 3 selected materials.
+素材を選択して `OK` を押すと、最初に選択した3つの素材の概要が表示されます。
 
 ![Material Summary](https://i.imgur.com/LDrLxre.png)
 
-## Spam
+## スパム
 
-How the spam option works
+スパムオプションの仕組み
 
 [https://github.com/Fate-Grand-Automata/FGA/issues/510](https://github.com/Fate-Grand-Automata/FGA/issues/510 "https://github.com/Fate-Grand-Automata/FGA/issues/510")
 
-## Server
+## サーバー
 
-If you play in multiple servers you can make your scripts only show up only for that specific server in the pop up menu when you're in-game.
+複数のサーバーでプレイしている場合、ゲーム内でポップアップメニューが表示されたときに、その特定のサーバーのスクリプトのみを表示するようにできます。
 
 ![Battle Configs - Server Selection](https://i.imgur.com/ihEg1WS.jpeg "Battle Configs - Server Selection")
 
-## Party Selection
+## パーティ選択
 
-You can assign one of the party slots to your scripts so that whenever you start FGA, it will check if your last use party is on the right slot and  
-switch to the right one if it's not.
+パーティスロットの1つをスクリプトに割り当てることができます。これにより、FGAを起動するたびに、最後に使用したパーティが正しいスロットにあるかどうかを確認し、  
+そうでない場合は正しいスロットに切り替えます。
 
 ![Battle Configs - Party Selection](https://i.imgur.com/ACFI8kc.jpeg "Battle Configs - Party Selection")
 
-## Card Priority (optional)
+## カード優先度 (オプション)
 
-Card Priority is an optional feature.  
-Please note, you do not have to set them everytime you're making a new script.
+カード優先度はオプション機能です。  
+新しいスクリプトを作成するたびに設定する必要はないことに注意してください。
 
 ![Battle Configs - Card Priority](https://i.imgur.com/XbdSqhZ.jpeg "Battle Configs - Card Priority")
 
 ___  
 
-### Card Priority explanation
+### カード優先度の説明
 
-Card Priority is used to tell FGA how to handle face cards.
+カード優先度は、FGAにフェイスカードの処理方法を指示するために使用されます。
 
-With cards in the high will have priority usage over cards on the low end
+上位にあるカードは、下位にあるカードよりも優先的に使用されます。
 
 ![Battle Configs - Card Priority Interface](https://i.imgur.com/VGszBHI.jpeg)
 
-#### Symbols used in Card Priority
+#### カード優先度で使用される記号
 
-- WB = Weak Buster
-- WA = Weak Art
-- WQ = Weak Quick
-- B - Buster
-- A - Art
-- Q - Quick
-- RB = Resist Buster
-- RA = Resist Art
-- RQ = Resist Quick
+- WB = 弱いバスター
+- WA = 弱いアーツ
+- WQ = 弱いクイック
+- B - バスター
+- A - アーツ
+- Q - クイック
+- RB = 抵抗バスター（バスター以外を優先）
+- RA = 抵抗アーツ
+- RQ = 抵抗クイック
 
-Cards can be changed around for different use case eg:
+カードは、次のようなさまざまなユースケースに合わせて変更できます。
 
-- For Buster cards priority:
+- バスターカード優先の場合：
 
   ![Battle Configs - Card Priority | Buster](https://i.imgur.com/0I1BRzp.jpeg "Battle Configs - Card Priority | Buster")
 
-- For charging NP with face cards (Arts cards priority):
+- フェイスカードでNPチャージする場合（アーツカード優先）：
 
   ![Battle Configs - Card Priority | Art](https://i.imgur.com/c0IRnTr.jpeg "Battle Configs - Card Priority | Art")
 
-- For stars (Quick cards priority):
+- スター稼ぎの場合（クイックカード優先）：
 
   ![Battle Configs - Card Priority | Quick](https://i.imgur.com/2a483et.jpeg "Battle Configs - Card Priority | Quick")
 
-If you want to have different card priority for different waves, then you can add more waves and rearrange the card priority to your liking.
+異なるWAVEで異なるカード優先度を設定したい場合は、WAVEを追加して、カード優先度を好みに合わせて並べ替えることができます。
 
-Otherwise, the default will be used throughout all waves, so if you want the same priority, you will only need to just setup the wave 1 priority  
-option OR leave it as it is.
+それ以外の場合は、すべてのWAVEでデフォルトが使用されるため、同じ優先度が必要な場合は、WAVE 1の優先度オプションを設定するか、そのままにしておくだけで済みます。
 
-Hence, there is no reason to add more if you're not gonna use it for something different.  
+したがって、異なる目的で使用しない場合は、追加する必要はありません。  
 ![Battle Configs - Card Priority | Default](https://i.imgur.com/N6WfLVB.jpeg "Battle Configs - Card Priority | Default")
 ___  
 
-### Servant Priority
+### サーヴァント優先度
 
-Servant priority takes higher priority over card priority.
+サーヴァント優先度は、カード優先度よりも優先されます。
 
-In order to activate the servant priority you must turn it on.
+サーヴァント優先度を有効にするには、オンにする必要があります。
 
 ![Servant priority on](https://i.imgur.com/KSXE36s.png)
 
-Then you can now select the servant you want to prioritize.
+その後、優先したいサーヴァントを選択できます。
 
 ![Servant priority](https://i.imgur.com/fz9BBtX.png)
 
-Follow the positioning on the [Party Mapping](#party-mapping)
+[パーティ配置](#パーティ配置)の位置に従ってください。
 
 ___  
 
-### Brave Chain
+### ブレイブチェイン
 
-There are only 3 options for brace chains unless you use Servant Priority.
+サーヴァント優先度を使用しない限り、ブレイブチェインには3つのオプションしかありません。
 
 ![Battle Configs - Card Priority | Brave Chain options](https://i.imgur.com/nhPPIM0.jpeg "Battle Configs - Card Priority | Brave Chain options")
 ___  
 
-### Rearrange Cards
+### カードの並べ替え
 
-When you pick 3 face cards in FGO, the position of the card determines the damage and effect of the card.  
-For example, Quick cards generate more stars, Arts cards generate more NP, and Buster cards deal more damage.
+FGOで3枚のフェイスカードを選ぶ際、カードの位置によってダメージと効果が決まります。  
+例えば、クイックカードはスターを多く生成し、アーツカードはNPを多く生成し、バスターカードはより多くのダメージを与えます。
 
-At the same time, the 1st card will determine the bonus effect applied to all face cards. For example, if a  
-Buster card is picked first, all face cards get a damage boost.
+同時に、1枚目のカードはすべてのフェイスカードに適用されるボーナス効果を決定します。例えば、  
+バスターカードが最初に選ばれると、すべてのフェイスカードのダメージが増加します。
 
-The Rearrange Cards feature orders the 3 strongest cards so the 2nd strongest is used last.
+カードの並べ替え機能は、2番目に強いカードが最後に使用されるように、3枚の最強カードを並べ替えます。
 
 ![Face Cards](img/face-cards.jpg)
 
-If default card priority is used, FGA will pick these 3 cards:
-- Jeanne Archer Buster (strongest card)
-- Castoria Buster (3rd strongest card)
-- Jeanne Archer Arts (2nd strongest card)
+デフォルトのカード優先度が使用される場合、FGAは次の3枚のカードを選択します：
+- 水着ジャンヌ バスター (最強カード)
+- キャストリア バスター (3番目に強いカード)
+- 水着ジャンヌ アーツ (2番目に強いカード)
 
 ___  
 
-## Support Selection
+## サポート選択
 
-### Class Selection
+### クラス選択
 
-If you do not select any class, FGA will pick support from the current class that is showing in the screen.
+クラスを選択しない場合、FGAは画面に表示されている現在のクラスからサポートを選択します。
 
 ![Battle Configs - Support Selection | Class Selection](https://i.imgur.com/fM3HW6p.png "Battle Configs - Support Selection | Class Selection")
 
-Be sure to click on the class that you want to select.
+選択したいクラスをクリックしてください。
 
 ![click class](https://i.imgur.com/yRsgVGU.png)
 
-If you want to check the `All` option toggle this button.
+`All` オプションを確認したい場合は、このボタンを切り替えます。
 
 ![All](https://i.imgur.com/rKsjhgd.png)
 
-:warn: This feature does not work reliably for users who have not cleared Solomon. The "Start Quest" button  
-will become unresponsive until you manually click the Back button in the top left.
+:warn: この機能は、ソロモンをクリアしていないユーザーには確実に機能しません。「クエスト開始」ボタンは、  
+左上の戻るボタンを手動でクリックするまで反応しなくなります。
 
-### Support Selection Options
+### サポート選択オプション
 
-There are 3 ways to select support.
+サポートを選択するには3つの方法があります。
 
 ![Battle Configs - Support Selection](https://i.imgur.com/ZAJsjDK.png "Battle Configs - Support Selection")
 
-1. First
+1. First（最初）
 
-   FGA will pick the first support that shows up in the support selection screen.
+   FGAは、サポート選択画面に表示される最初のサポートを選択します。
 
-2. Manual
+2. Manual（手動）
 
-   FGA will exit and you must manually pick the support. After picking up the support, Run the FGA again.
+   FGAは終了し、手動でサポートを選択する必要があります。サポートを選択した後、再度FGAを実行してください。
 
-3. Preferred
+3. Preferred（優先）
 
-   FGA will pick the support that matches the settings in support selection in that order.
+   FGAは、サポート選択の設定に一致するサポートをその順序で選択します。
 
-### Preferred Selection
+### 優先選択
 
-If you want to specify which support you want to use, you can use the preferred selection.
+使用したいサポートを指定したい場合は、優先選択を使用できます。
 
 ![Battle Configs - Support Selection | Preferred Selection](https://i.imgur.com/VcKxqmu.png "Battle Configs - Support Selection | Preferred Selection")
 
-In order to set the preferred settings, you must click on the preferred selection option.
+優先設定を行うには、優先選択オプションをクリックする必要があります。
 
 ![Battle Configs - Support Selection | Preferred Selection](https://i.imgur.com/om1dM9K.png "Battle Configs - Support Selection | Preferred Selection")
 
-Then, you can set the preferred settings.
+その後、優先設定を行うことができます。
 
-#### Preferred Selection - Preferred Servant
+#### 優先選択 - 優先サーヴァント
 
-Click on the Preferred Servants option to show a dialog where you can select your wanted Servants.
+優先サーヴァントオプションをクリックすると、希望するサーヴァントを選択できるダイアログが表示されます。
 
 ![Servants](https://i.imgur.com/G2aheeG.png)
 
-Then you can select if you want the preferred servant to be `max ascended` and which skills to be `max level`
+その後、優先サーヴァントが `最終再臨` である必要があるか、どのスキルが `スキルマ` である必要があるかを選択できます。
 
 ![Servant Settings](https://i.imgur.com/NRpwsuV.png)
 
-Note: FGA can only reliably detect if the skill level is max level `Lvl. 10` or not. FGA can't detect the current skill level.
+注：FGAはスキルレベルが最大レベル `Lv. 10` かどうかしか確実に検出できません。FGAは現在のスキルレベルを検出できません。
 
-#### Preferred Servant - Preferred CE
+#### 優先サーヴァント - 優先礼装
 
-Click on Preferred CE and select the wanted CEs.
+優先礼装をクリックし、希望する礼装を選択します。
 
 ![CE](https://i.imgur.com/017VHsd.png)
 
-Then you can select if you want the preferred CE to be `max limit broken`.
+その後、優先礼装が `最大解放` である必要があるかを選択できます。
 
 ![CE Settings](https://i.imgur.com/SimCcz4.png)
 
-However, for events it's easier to use the in-game CE filter instead of creating event CE images  
-with the Support Image Maker.
+ただし、イベントの場合は、サポート画像作成でイベント礼装画像を作成するよりも、  
+ゲーム内の特効礼装フィルターを使用する方が簡単です。
 
-#### Preferred Servant - Preferred Friends
+#### 優先サーヴァント - 優先フレンド
 
-Enable this option if you want to use Support Servants from specific friends.
+特定のフレンドのサポートサーヴァントを使用したい場合は、このオプションを有効にします。
 
-This is useful if level 90 NP1 Servants are not strong enough for the farming quest. Since FGA can't detect  
-Servant Levels, NP levels and Append Skill levels, this allows you to filter for those using friend names.
+これは、レベル90の宝具1サーヴァントでは周回クエストに十分な強さがない場合に役立ちます。FGAはサーヴァントのレベル、  
+宝具レベル、アペンドスキルレベルを検出できないため、フレンド名を使用してそれらをフィルタリングできます。
 
-Of course, FGA won't be able to select non-friend Servants who would fulfill those criteria.
+もちろん、FGAはそれらの基準を満たすフレンド以外のサーヴァントを選択することはできません。
 
-If there are no images in the `support` -> `friends` directory, it will look like this:
+`support` -> `friends` ディレクトリに画像がない場合は、次のようになります：
 
 ![Preferred Friends](https://i.imgur.com/GAq5wIK.png)
 
-Once you have created images via the Support Image Maker, you can select your friends.
+サポート画像作成で画像を作成したら、フレンドを選択できます。
 
 ![Preferred Friends](https://i.imgur.com/yJGbnsn.png)
 
-#### Final Look
+#### 最終確認
 
 ![Preferred Selection](https://i.imgur.com/DSjRziN.png)
 
-#### Fallback
+#### フォールバック
 
-If the preferred support is not found, FGA will refresh the support list according to the settings in  
-More Options -> Advanced -> Fine-Tune -> Support.
+優先サポートが見つからない場合、FGAは `More Options -> Advanced -> Fine-Tune -> Support` の設定に従って  
+サポートリストを更新します。
 
 ![Battle Configs - Support Selection | Preferred Selection | Fine-Tune](https://i.imgur.com/Ewh6o4r.png "Battle Configs - Support Selection | Preferred Selection | Fine-Tune")
 
-After the limit was reached (e.g. number of refreshes), FGA will act depending on what is set in the fallback option.
+制限に達した後（例：更新回数）、FGAはフォールバックオプションでの設定に応じて動作します。
 
 ![Fallback](https://i.imgur.com/1z9dP1t.png)

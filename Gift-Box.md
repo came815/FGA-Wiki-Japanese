@@ -1,16 +1,16 @@
-Gift Box script is just for receiving all Silver and some Gold embers from your present Box.
+プレゼントボックススクリプトは、プレゼントボックスからすべての銀種火と一部の金種火を受け取るためのものです。
 
 ![Lottery](https://cdn.discordapp.com/attachments/1117932403571294228/1137078014228824134/Screenshot_20230803-042802.png "Lottery UI - with Gift Box")
 ![Gift Box](https://cdn.discordapp.com/attachments/1117932403571294228/1137078258874204331/Screenshot_20230803-042836.png "Lottery UI")
 
 ***
 
-"Max Gold ember set size" setting explanation:
+「金種火の最大スタック数」設定の説明：
 
 ***
 
-0 = For no gold ember (will only pick silver embers)
-Any number more than zero, will pick Gold embers that are lower or equal to the selected number.
+0 = 金種火を受け取らない（銀種火のみ受け取る）
+0より大きい数字は、その数字以下のスタック数の金種火を受け取ります。
 
-E.g.  Based on the images posted above,
-FGA will select Gold (and silver) embers that are equal to or less than 10.
+例：上記の画像に基づくと、
+FGAは10枚以下の金種火（および銀種火）を選択します。

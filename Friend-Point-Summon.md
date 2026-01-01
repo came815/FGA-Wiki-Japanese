@@ -1,13 +1,13 @@
-Friend Point Summon script won't do the daily free summon. You have to do the daily free summon yourself.
+フレンドポイント召喚スクリプトは、毎日の無料召喚は行いません。毎日の無料召喚は自分で行う必要があります。
 
 <img src="img/free-summon.png" width="500">
 
-It can start after you've done the daily free summon:
+毎日の無料召喚を行った後に開始できます：
 
 <img src="img/fp.jpg" width="500">
 
-Or, you can also start it from the summon results screen:
+または、召喚結果画面から開始することもできます：
 
 <img src="img/fp-new.jpg" width="500">
 
-This script won't start on Saint Quartz summon screen as a safeguard, unless you start from the summon results screen.
+このスクリプトは、召喚結果画面から開始しない限り、安全のため聖晶石召喚画面では開始しません。

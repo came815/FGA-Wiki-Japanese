@@ -1,6 +1,6 @@
-You can donate over at [Ko-Fi](https://ko-fi.com/fategrandautomata). Your support will help keeping the project alive.
+[Ko-Fi](https://ko-fi.com/fategrandautomata)から寄付することができます。皆様の支援は、プロジェクトを継続するために役立てられます。
 
-Past supporters:
+過去のサポーター：
 
 |                                 |              |
 |---------------------------------|--------------|

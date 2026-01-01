@@ -1,5 +1,5 @@
-[Privacy Policy](Privacy-Policy) - [License](https://github.com/MathewSachin/Fate-Grand-Automata/blob/master/LICENSE) - [Donations](Donations)
+[プライバシーポリシー](Privacy-Policy) - [ライセンス](https://github.com/MathewSachin/Fate-Grand-Automata/blob/master/LICENSE) - [寄付](Donations)
 
-Google Play and the Google Play logo are trademarks of Google LLC.
+Google PlayおよびGoogle Playロゴは、Google LLCの商標です。
 
-Fate/Grand Order is Copyright Aniplex Inc., DELiGHTWORKS, Aniplex of America and Sony Music Entertainment (Japan) Inc. All images and names owned and trademarked by Aniplex Inc., DELiGHTWORKS, Aniplex of America and Sony Music Entertainment (Japan) Inc. are property of their respective owners.
+Fate/Grand Orderは、株式会社アニプレックス、ディライトワークス株式会社、Aniplex of America、Sony Music Entertainment (Japan) Inc.の著作物です。Aniplex Inc.、DELiGHTWORKS、Aniplex of America、Sony Music Entertainment (Japan) Inc.が所有および商標登録しているすべての画像と名前は、それぞれの所有者に帰属します。

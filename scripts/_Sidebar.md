@@ -1,7 +1,7 @@
-[Home](Home) > Scripts
+[ホーム](Home) > スクリプト
 
-- [Battle](Battle)
-- [FP Summon](Friend-Point-Summon)
-- [Lottery](Lottery)
-- [Support Image Maker](Support-Image-Maker)
-- [Gift Box](Gift-Box)
+- [バトル](Battle)
+- [FP召喚](Friend-Point-Summon)
+- [ボックスガチャ](Lottery)
+- [サポート画像作成](Support-Image-Maker)
+- [プレゼントボックス](Gift-Box)

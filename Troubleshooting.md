@@ -1,146 +1,146 @@
-## Step 1
+## ステップ 1
 
-Force-stop FGA or restart your phone and see if that works.\
-This is a quick-fix for battery optimization issues.
+FGAを強制停止するか、スマートフォンを再起動して動作するか確認してください。\
+これはバッテリー最適化の問題に対する簡単な解決策です。
 
-## Other screen recorders
+## 他の画面録画アプリ
 
-Don't use other screen recorders with FGA, if you do, force-stop FGA if it doesn't work properly.\
-When recording for bug-reports for FGA, use the inbuilt recorder from `More options/Advanced/Record screen`.
+FGAと一緒に他の画面録画アプリを使用しないでください。使用する場合は、正しく動作しないならFGAを強制停止してください。\
+FGAのバグ報告用に録画する場合は、`More options/Advanced/Record screen` にある内蔵レコーダーを使用してください。
 
-## Where's 'Script Mode', Lottery, FP, Support Image Maker?
+## 「スクリプトモード」、ボックスガチャ、FP召喚、サポート画像作成はどこ？
 
-The app automatically detects which script can be run on the current screen.\
-It will show the relevant option when you click on the PLAY button.\
-Support Image Maker shows up as a button on the bottom-left corner of the popup if you click on the PLAY button on the support screen.
+アプリは現在の画面で実行可能なスクリプトを自動的に検出します。\
+再生ボタンをクリックすると、関連するオプションが表示されます。\
+サポート画像作成は、サポート画面で再生ボタンをクリックすると、ポップアップの左下にボタンとして表示されます。
 
-## Where's the PLAY button?
+## 再生ボタンはどこ？
 
-The PLAY button only appears when you switch your phone to horizontal mode, for example when you start FGO. If it still doesn't appear you can try a combination of stopping and starting accessibility and force-closing FGA until it appears.
+再生ボタンは、FGOを起動したときなど、スマートフォンを横向きモードにしたときにのみ表示されます。それでも表示されない場合は、アクセシビリティの停止と開始、および表示されるまでFGAを強制終了することを組み合わせて試すことができます。
 
-If the button disappears overnight or when you lock your screen, then battery optimization is at fault. See [#314](https://github.com/Fate-Grand-Automata/FGA/issues/314).
+一晩経った後や画面をロックした後にボタンが消える場合は、バッテリー最適化が原因です。[#314](https://github.com/Fate-Grand-Automata/FGA/issues/314)を参照してください。
 
-## The PLAY button is in the way when I watch videos
+## 動画を見るときに再生ボタンが邪魔
 
-On the FGA notification, press the arrow in the top right, then click Stop.
-If you want to enable the play button again, open the FGA app and start the service
+FGAの通知で、右上の矢印を押して、停止をクリックします。
+再生ボタンを再度有効にするには、FGAアプリを開いてサービスを開始します。
 
-See [Example](https://discord.com/channels/1117873862500163684/1117932403571294228/1119641849032867971)
+[例](https://discord.com/channels/1117873862500163684/1117932403571294228/1119641849032867971)を参照してください。
 
-## Having trouble on Emulators?
+## エミュレーターで問題が発生しましたか？
 
-See [Running on Emulators](Running-on-Emulators)
+[エミュレーター](Running-on-Emulators)を参照してください。
 
-## Can I run FGA on Apple devices?
+## AppleデバイスでFGAを実行できますか？
 
-No, the app uses Android-only code. There are some auto-clickers for Apple, but it won't have the intelligence of FGA.
+いいえ、このアプリはAndroid専用のコードを使用しています。Apple用のオートクリッカーもいくつかありますが、FGAのようなインテリジェンスはありません。
 
-If you still want to use FGA, run it on an emulator or use normal auto-clickers.
+それでもFGAを使用したい場合は、エミュレーターで実行するか、通常のオートクリッカーを使用してください。
 
-Video guide for creating auto-clicker rules with voice controls: https://www.youtube.com/watch?v=JSFiys-j0JM
+音声コントロールでオートクリッカーのルールを作成するためのビデオガイド: https://www.youtube.com/watch?v=JSFiys-j0JM
 
-## Why are newer FGA versions a different app on my phone?
+## なぜ新しいFGAバージョンは別のアプリになるのですか？
 
-Starting with June 2023, the app is published under the package io.github.fate\_grand\_automata on Github and the Play Store.
+2023年6月以降、アプリはGithubおよびPlayストアでパッケージ `io.github.fate_grand_automata` として公開されています。
 
-This means you'll have to transfer your settings from the old com.mathewsachin.fategrandautomata app manually.
+つまり、設定を古い `com.mathewsachin.fategrandautomata` アプリから手動で移行する必要があります。
 
-The package change was required so I can publish the app as beta-only in the play store. Google doesn't allow me to publish the old app as beta unless I also make it publicly available, which attracts users who refuse to read instructions and leave 1-2 star ratings.
+パッケージの変更は、Playストアでアプリをベータ版としてのみ公開するために必要でした。Googleは、古いアプリを一般公開しない限りベータ版として公開することを許可していません。一般公開すると、説明を読まずに1〜2つ星の評価を残すユーザーが集まってしまうためです。
 
-The Play Store version allows user to use the Accessibility Service feature without restrictions and to update FGA automatically.
+Playストア版では、ユーザーは制限なしにアクセシビリティサービス機能を使用でき、FGAを自動的に更新できます。
 
-## I'm trying to use FGA for the first time and I can't click OK after clicking on the PLAY button
+## 初めてFGAを使おうとしていますが、再生ボタンをクリックした後OKをクリックできません
 
-You need to select a battle config on the left to use.
+左側のバトル設定を選択して使用する必要があります。
 
-## Where did the "Stop after CE drop" feature go?
+## 「礼装ドロップ後に停止」機能はどこへ行きましたか？
 
-It's now part of the window appearing after pressing the PLAY button in FGO and allows you to set it to stop after X amount of CE drops
+FGOで再生ボタンを押した後に表示されるウィンドウの一部となり、指定した枚数の礼装ドロップ後に停止するように設定できます。
 
-## Can I migrate my settings from the Quick icon version to the Buster icon one?
+## 設定をQuickアイコン版からBusterアイコン版に移行できますか？
 
-No, such a functionality was not implemented, but you can do it yourself:
+いいえ、そのような機能は実装されていませんが、自分で実行できます：
 
-*   Install the Buster version from the play store, but keep the Quick version for now
-*   Export all battle configs in the Quick app
-*   Import them to the Buster app
-*   Transfer the rest of the settings manually by checking all settings in the old app and configuring the new app the same way
+*   PlayストアからBusterバージョンをインストールしますが、Quickバージョンは今のところ保持してください
+*   Quickアプリですべてのバトル設定をエクスポートします
+*   それらをBusterアプリにインポートします
+*   残りの設定は、古いアプリですべての設定を確認し、新しいアプリを同じように構成することで手動で転送します
 
-## Will I get banned for using FGA?
+## FGAを使用するとBANされますか？
 
-FGO's Terms of Service contains this line, so everything could be banworthy to them:
-(17) Any other act which Aniplex considers inappropriate.
+FGOの利用規約にはこの行が含まれているため、すべてがBANの対象になり得ます：
+(17) その他、Aniplexが不適切と判断する行為
 
-However, nobody got banned yet for using 3rd party apps. They mainly ban for account trading.
+しかし、サードパーティのアプリを使用したことでBANされた人はまだいません。彼らは主にアカウント売買をBANしています。
 
-## Do I need root mode for FGA? My phone is not rooted.
+## FGAにはRootモードが必要ですか？私のスマホは非Rootです。
 
-You don't need root, but you can't record videos of FGA in Android 13 without it.
+Rootは必要ありませんが、Android 13ではRootがないとFGAの動画を録画できません。
 
-Some emulators need root mode to work and if you have a rooted phone, you should enable root mode because you'll get fewer issues.
-See https://youtu.be/iIjZPjDcZeM for how to record on android 13 and up without root
+一部のエミュレーターは動作するためにRootモードが必要であり、Root化されたスマホを持っている場合は、問題が少なくなるためRootモードを有効にする必要があります。
+RootなしでAndroid 13以上で録画する方法については、https://youtu.be/iIjZPjDcZeM を参照してください。
 
-## Can you use FGA to do story nodes?
+## ストーリーのノードでFGAを使用できますか？
 
-No, because of several reasons:
+いいえ、いくつかの理由があります：
 
-*   FGO requires you to search for and select the next story node on the map, which requires complicated swiping and tapping. There's no way a computer knows where to find it and how to navigate to it.
-*   Starting with Camelot, Story chapters become difficult and can't be beaten with Level 120 Servants consistently. At that point you'll have to look up enemy patterns and build specialized teams.
-*   The SKIP button in the top right can't be detected reliably, so FGA will get stuck at dialogue options (top or bottom answer)
+*   FGOでは、マップ上で次のストーリーノードを検索して選択する必要があり、これには複雑なスワイプとタップが必要です。コンピューターには、それがどこにあるか、そしてそこにナビゲートする方法を知る術がありません。
+*   キャメロット以降、ストーリーの章は難しくなり、レベル120のサーヴァントでも一貫して勝つことはできません。その場合、敵のパターンを調べて、特化したチームを編成する必要があります。
+*   右上のスキップボタンを確実に検出できないため、FGAは会話の選択肢（上または下の回答）で止まってしまいます。
 
-# IMPORTANT: Make sure the game looks as FGA wants it to
+# 重要：FGAが想定するゲーム画面になっているか確認してください
 
-If you're having trouble, this is mostly related.
-See [Game Area detection](Game-Area-detection)
+問題が発生している場合は、ほとんどがこれに関連しています。
+[ゲームエリア検出](Game-Area-detection)を参照してください。
 
-## Clicking on PLAY doesn't open the popup to start scripts?
+## 再生ボタンをクリックしてもスクリプト開始のポップアップが開かない
 
-Game booster/Game mode or other app blocking notifications/popups when a game (FGO) is running.
-Turn them OFF. Known to happen on some LG, Samsung and Motorola.
+ゲームブースター/ゲームモード、またはゲーム（FGO）の実行中に通知/ポップアップをブロックする他のアプリが原因です。
+それらをオフにしてください。一部のLG、Samsung、Motorolaで発生することが知られています。
 
-For LG:
-Turn OFF Game Tools since it has the feature to prevent ALERTS from showing up.\
-This prevents the dialog which lets you pick AutoSkill config from showing up.\
+LGの場合：
+ゲームツールにはアラートの表示を防ぐ機能があるため、ゲームツールをオフにしてください。\
+これにより、自動スキル設定を選択できるダイアログが表示されなくなります。\
 https://www.lg.com/us/support/help-library/lg-g7-thinq-gaming-tools-CT10000027-20150726480680
 
-On other phones, if you have something like a Game Booster that blocks alerts from other apps when playing a game, turn it OFF.
-Instructions would vary depending on your device, so Google.
+他のスマートフォンの場合、ゲームのプレイ中に他のアプリからのアラートをブロックするゲームブースターのようなものがある場合は、オフにしてください。
+手順はデバイスによって異なるため、Googleで検索してください。
 
-## Worked before, doesn't work now
+## 以前は動作していたのに、今は動作しない
 
-See [#314](https://github.com/Fate-Grand-Automata/FGA/issues/314)
+[#314](https://github.com/Fate-Grand-Automata/FGA/issues/314)を参照してください。
 
-## Keeps asking for Accessibility even after turning it ON
+## アクセシビリティをオンにしても、何度も要求される
 
-See [#314](https://github.com/Fate-Grand-Automata/FGA/issues/314)
+[#314](https://github.com/Fate-Grand-Automata/FGA/issues/314)を参照してください。
 
-## Uses skills on the wrong servant or doesn't use skills at all
+## 間違ったサーヴァントにスキルを使用する、またはスキルを全く使用しない
 
-Do you have skill confirmation ON in FGO?\
-If so, either turn that OFF or turn ON `More options/Skill confirmation` in FGA.
+FGOでスキル確認をオンにしていますか？\
+はいの場合、それをオフにするか、FGAの `More options/Skill confirmation` をオンにしてください。
 
-## Not picking NP/cards on Attack screen OR Got stuck in some info screen
+## 攻撃画面で宝具/カードを選択しない、または情報画面で止まってしまう
 
-Is it just your phone lagging badly? If so, either get a new phone or try increasing the delays in `More options/Fine-tune`.
+スマホのラグがひどいだけではありませんか？その場合は、新しいスマホを入手するか、`More options/Fine-tune` で遅延を増やしてみてください。
 
-## Doesn't work on some screens
+## 一部の画面で動作しない
 
-1.  Check that you're not placing the PLAY button in a weird place.\
-    See [Where should I place the PLAY button?](#where-should-i-place-the-play-button)
+1.  再生ボタンを変な場所に置いていないか確認してください。\
+    [再生ボタンはどこに配置すべきですか？](#再生ボタンはどこに配置すべきですか)を参照してください。
 
-2.  Is there some overlay on your phone/emulator screen that can screw up image matching?\
-    For example:
+2.  画像マッチングを台無しにするようなオーバーレイがスマホ/エミュレーター画面にありますか？\
+    例：
 
     <img src="img/overlay.jpg" width="300">
 
-## Where should I place the PLAY button?
+## 再生ボタンはどこに配置すべきですか？
 
-Bottom-left corner is ideal. While you can drag the button around to other places, there is a possibility of screwing things up if it comes in the way of image matching.
+左下隅が理想的です。ボタンを他の場所にドラッグすることはできますが、画像マッチングの邪魔になると、問題が発生する可能性があります。
 
-## Why is FGA opening Servant details at the start of the battle?
+## なぜFGAは戦闘開始時にサーヴァント詳細を開くのですか？
 
-That's an intended feature for detecting which face cards belong to which Servant.
+それは、どのフェイスカードがどのサーヴァントに属しているかを検出するための意図的な機能です。
 
-Every time a new Servant enters the field, FGA will also open up their details to take a screenshot of their face.
+新しいサーヴァントがフィールドに入るたびに、FGAはその詳細を開いて顔のスクリーンショットを撮ります。
 
-It can be disabled in `More Options`, but you won't be able to use several features relying on face card matching.
+`More Options` で無効にすることができますが、フェイスカードの一致に依存するいくつかの機能を使用できなくなります。
